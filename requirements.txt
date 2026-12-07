@@ -1,0 +1,12 @@
+---
+
+**3. Файл `requirements.txt`:**
+
+```text
+numpy
+pandas
+scikit-learn
+lightgbm
+torch
+transformers
+accelerate

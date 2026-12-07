@@ -1,5 +1,4 @@
-# nto-zone67-cyclic-nlp
-NLP solution for cyclic string binary classification ("Zone 67", NTO Big Data &amp; ML 2026/27): custom Cyclic Kneser-Ney LM, NB-SVM, TF-IDF stacking, and RoBERTa with rotation TTA.
+
 # 🛸 Zone 67 — Cyclic String Classification (NTO Big Data & ML 2026/27)
 
 Solution for the **Zone 67** NLP task from the **National Technological Olympiad (NTO) 2026/27 — Big Data & Machine Learning** (Stage 2).
